@@ -44,9 +44,9 @@ export const OFFICIAL_APPS = [
     blurb: "Morning HRV, standing test and calm breathing with a chest strap.",
     installPage: "https://stillpoint.anonacondacodelab.com/android.html",
     release: {
-      version: "1.0.2",
-      file: "StillPoint-1.0.2.apk",
-      sha256: "b5048db3e779746c8f1999e4fbb16212e5e09b4b9eabac3410433535671d415f",
+      version: "1.0.3",
+      file: "StillPoint-1.0.3.apk",
+      sha256: "d615c268ea3c4445d3c4a0e7e599fcb2dde8d4f003b2ffb9943b682de1f6b514",
     },
   },
   {
@@ -80,9 +80,9 @@ export const OFFICIAL_APPS = [
     blurb: "Cover faces, numbers and text in photos and screenshots before you share them.",
     installPage: "https://redact.anonacondacodelab.com/android.html",
     release: {
-      version: "1.0.0",
-      file: "Redact-1.0.0.apk",
-      sha256: "7cbe9bcbe5c1ae5526d2ed43c77911560ed888ce96fa92e66db1bd98f31f0960",
+      version: "1.0.1",
+      file: "Redact-1.0.1.apk",
+      sha256: "658ec3b0ecaed12a349c4094726000be34c40d309b37538fb4d99a2ae98cb986",
     },
   },
   {

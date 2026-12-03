@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.3
+
+- Redact updated to 1.0.1 and Still Point to 1.0.3 (checksums from each release's `.sha256` file, studio certificate
+  checked).
+
 ## 0.3.2
 
 - Lead One ECG updated to 1.8.5 and Flatbed to 1.0.4 (checksums from each release's `.sha256` file, studio certificate
