@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.4
+
+- Renew 1.0.0 added to "One of our apps" (checksum from its release's `.sha256` file, studio certificate checked). Renew
+  is Android-only, so its "Install page" is its page on the studio site.
+
 ## 0.3.3
 
 - Redact updated to 1.0.1 and Still Point to 1.0.3 (checksums from each release's `.sha256` file, studio certificate

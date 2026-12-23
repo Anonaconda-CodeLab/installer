@@ -97,6 +97,19 @@ export const OFFICIAL_APPS = [
       sha256: "056e0611584d24129268a637c44e04254dafbbc34818eba8a2812fa794891837",
     },
   },
+  {
+    id: "renew",
+    repo: "renew", // github.com/Anonaconda-CodeLab/renew
+    name: "Renew",
+    blurb: "Passport, visa, licence and insurance expiry dates, with reminders well ahead.",
+    // Android-only: no web app of its own, so its install notes live on the studio site
+    installPage: "https://anonacondacodelab.com/renew/",
+    release: {
+      version: "1.0.0",
+      file: "Renew-1.0.0.apk",
+      sha256: "12c715866e3eac31cbca3902e88d24ce527c1f7d984f341ce37859f812546522",
+    },
+  },
 ];
 
 /**

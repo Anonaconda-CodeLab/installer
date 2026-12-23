@@ -10,14 +10,14 @@ import { signingCertSha256s, formatFingerprint } from "../src/apk.js";
 const sha256 = (bytes) => createHash("sha256").update(bytes).digest("hex");
 
 test("every official app has a well-formed latest release", () => {
-  assert.equal(OFFICIAL_APPS.length, 7);
+  assert.equal(OFFICIAL_APPS.length, 8);
   const ids = new Set();
   for (const app of OFFICIAL_APPS) {
     assert.ok(!ids.has(app.id), `${app.id} listed once`);
     ids.add(app.id);
     assert.ok(app.name && app.blurb, `${app.id} has a name and blurb`);
     assert.match(app.repo, /^[a-z0-9-]+$/, `${app.id} repo`);
-    assert.match(app.installPage, /^https:\/\/[a-z]+\.anonacondacodelab\.com\/android\.html$/, `${app.id} install page`);
+    assert.match(app.installPage, /^https:\/\/([a-z]+\.anonacondacodelab\.com\/android\.html|anonacondacodelab\.com\/[a-z-]+\/)$/, `${app.id} install page`);   // Renew is Android-only: its page is on the studio site
     const { version, file, sha256: sum } = app.release;
     assert.match(version, /^\d+\.\d+\.\d+$/, `${app.id} version`);
     assert.match(sum, /^[0-9a-f]{64}$/, `${app.id} SHA-256 is 64 lowercase hex characters`);
