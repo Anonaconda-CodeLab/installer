@@ -20,9 +20,9 @@ export const OFFICIAL_APPS = [
     blurb: "ECG recorder for the Polar H10 chest strap.",
     installPage: "https://leadone.anonacondacodelab.com/android.html",
     release: {
-      version: "1.8.5",
-      file: "LeadOne-ECG-1.8.5.apk",
-      sha256: "278c50d93b140efa6f3d83772cd60e950670b2afd4f8f2c1c902172cf4bf9a9b",
+      version: "1.8.6",
+      file: "LeadOne-ECG-1.8.6.apk",
+      sha256: "c9949783485be3376943532d49f275fcccc46418a54057dd209a795cd4037942",
     },
   },
   {
@@ -105,9 +105,9 @@ export const OFFICIAL_APPS = [
     // Android-only: no web app of its own, so its install notes live on the studio site
     installPage: "https://anonacondacodelab.com/renew/",
     release: {
-      version: "1.0.0",
-      file: "Renew-1.0.0.apk",
-      sha256: "12c715866e3eac31cbca3902e88d24ce527c1f7d984f341ce37859f812546522",
+      version: "1.0.1",
+      file: "Renew-1.0.1.apk",
+      sha256: "0a35496b28d889f76c122c5a96eb1d613e359a6cee9e5618c8b0d598873dd84f",
     },
   },
 ];

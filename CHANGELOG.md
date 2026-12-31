@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.5
+
+- Lead One ECG updated to 1.8.6 and Renew to 1.0.1 (checksums from each release's `.sha256` file, studio certificate
+  checked).
+
 ## 0.3.4
 
 - Renew 1.0.0 added to "One of our apps" (checksum from its release's `.sha256` file, studio certificate checked). Renew
